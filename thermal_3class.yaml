@@ -1,0 +1,9 @@
+names:
+- hotspot
+- diode
+- open_circuit
+nc: 3
+path: /Volumes/Untitled/ML/thermal_3class
+test: test/images
+train: train/images
+val: valid/images
